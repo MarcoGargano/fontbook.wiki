@@ -1,6 +1,8 @@
 Welcome to the Fontbook wiki!
 
 
+***
+
 
 **Interesting reading:**
 
